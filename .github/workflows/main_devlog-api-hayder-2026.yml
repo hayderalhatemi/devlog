@@ -25,11 +25,14 @@ jobs:
 
       - name: npm install, build, and test
         working-directory: backend
+        env:
+          DATABASE_URL: postgresql://placeholder:placeholder@localhost:5432/placeholder
+          JWT_SECRET: test-secret-key-for-ci-1234567890
         run: |
-           npm ci
-           npx prisma generate
-           npm run build
-           npm run test --if-present
+          npm ci
+          npx prisma generate
+          npm run build
+          npm run test --if-present
 
       - name: Upload artifact for deployment job
         uses: actions/upload-artifact@v4
