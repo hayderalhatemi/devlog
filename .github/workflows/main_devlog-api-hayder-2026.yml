@@ -26,7 +26,7 @@ jobs:
       - name: npm install, build, and test
         working-directory: backend
         env:
-          DATABASE_URL: postgresql://placeholder:placeholder@localhost:5432/placeholder
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
           JWT_SECRET: test-secret-key-for-ci-1234567890
         run: |
           npm ci
