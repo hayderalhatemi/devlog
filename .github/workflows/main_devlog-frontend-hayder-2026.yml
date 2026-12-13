@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: '24.x'
 
-            - name: npm install, build, and test
+      - name: npm install, build, and test
         working-directory: frontend
         env:
           NEXT_PUBLIC_API_URL: https://devlog-api-hayder-2026-ehbdckgbagbefmax.swedencentral-01.azurewebsites.net
