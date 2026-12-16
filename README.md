@@ -318,9 +318,28 @@ Run it with the required environment variables for the database, JWT secret, and
 
 ## Deployment
 
+### Live Demo
+
 - Frontend: Vercel
 - Backend: Render
 - Database: Neon PostgreSQL
+
+### Microsoft Azure Deployment
+
+Successfully deployed and tested the full application on Azure:
+
+- Azure App Service for frontend and backend
+- Azure Database for PostgreSQL Flexible Server
+- Database migration using pg_dump and pg_restore
+- GitHub Actions CI/CD
+- OpenID Connect (OIDC)
+- IP-based firewall rules
+- SSL/TLS database connections
+- Environment variable configuration
+
+Azure deployment was completed for cloud learning purposes.
+Azure deployment workflows are currently disabled to avoid
+unnecessary hosting costs.
 
 ## Project Structure
 

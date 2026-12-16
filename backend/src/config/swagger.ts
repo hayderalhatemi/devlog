@@ -21,10 +21,6 @@ const options: swaggerJsdoc.Options = {
     },
     servers: [
       {
-        url: 'https://devlog-api-hayder-2026-ehbdckgbagbefmax.swedencentral-01.azurewebsites.net',
-        description: 'Azure Production',
-      },
-      {
         url: 'https://devlog-api-10nk.onrender.com',
         description: 'Production',
       },
